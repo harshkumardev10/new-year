@@ -6,13 +6,15 @@ export const EXPERIENCE_META = {
   targetIso: '2027-01-01T00:00:00',
 };
 
+const BASE = import.meta.env.BASE_URL;
+
 export const MEMORY_ITEMS = [
   {
     id: 1,
     index: '01',
     title: 'Little conversations.',
     caption: 'The quiet words that stayed long after the moment passed.',
-    image: '/photos/memory-1.jpg',
+    image: `${BASE}photos/memory-1.jpg`,
     objectPosition: 'center 32%',
     placeholderNote: 'A frame waiting for our little conversations',
     icon: 'message',
@@ -22,7 +24,7 @@ export const MEMORY_ITEMS = [
     index: '02',
     title: 'Random smiles.',
     caption: 'The effortless ones that brightened ordinary days.',
-    image: '/photos/memory-2.jpg',
+    image: `${BASE}photos/memory-2.jpg`,
     objectPosition: 'center 26%',
     placeholderNote: 'A frame waiting for a favorite smile',
     icon: 'smile',
@@ -32,7 +34,7 @@ export const MEMORY_ITEMS = [
     index: '03',
     title: 'Silly arguments.',
     caption: 'Even the small storms that reminded us how much we care.',
-    image: '/photos/memory-3.jpg',
+    image: `${BASE}photos/memory-3.jpg`,
     objectPosition: 'center 68%',
     placeholderNote: 'A frame waiting for a playful memory',
     icon: 'cloud',
@@ -42,7 +44,7 @@ export const MEMORY_ITEMS = [
     index: '04',
     title: 'Beautiful moments.',
     caption: 'The fleeting hours we wished could slow down just a little.',
-    image: '/photos/memory-4.jpg',
+    image: `${BASE}photos/memory-4.jpg`,
     objectPosition: 'center 22%',
     placeholderNote: 'A frame waiting for a favorite evening',
     icon: 'sparkles',
@@ -52,7 +54,7 @@ export const MEMORY_ITEMS = [
     index: '05',
     title: 'Things we learned.',
     caption: 'Patience, honesty, and growing a little gentler together.',
-    image: '/photos/memory-5.jpg',
+    image: `${BASE}photos/memory-5.jpg`,
     objectPosition: 'center 55%',
     placeholderNote: 'A frame waiting for a lesson worth keeping',
     icon: 'compass',
@@ -62,7 +64,7 @@ export const MEMORY_ITEMS = [
     index: '06',
     title: 'Memories worth keeping.',
     caption: 'Pieces of 2026 I will always carry quietly with me.',
-    image: '/photos/memory-6.jpg',
+    image: `${BASE}photos/memory-6.jpg`,
     objectPosition: 'center 46%',
     placeholderNote: 'A frame waiting for a timeless keepsake',
     icon: 'heart',

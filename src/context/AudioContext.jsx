@@ -2,8 +2,8 @@ import { createContext, useCallback, useContext, useEffect, useRef } from 'react
 
 const AudioContextStore = createContext(null);
 
-// Cache-busted path so browsers never reuse a stale pre-upload response
-const AUDIO_SRC = '/audio/midnight-piano.mp3?v=2';
+// Base-aware & cache-busted path so it works on both localhost and GitHub Pages (/new-year/)
+const AUDIO_SRC = `${import.meta.env.BASE_URL}audio/midnight-piano.mp3?v=2`;
 const TARGET_VOLUME = 0.7;
 const FADE_IN_MS = 2600;
 const FADE_STEP_MS = 50;
