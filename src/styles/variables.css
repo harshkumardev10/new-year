@@ -1,0 +1,35 @@
+:root {
+  /* Palette */
+  --bg-midnight: #090912;
+  --bg-navy: #11152c;
+  --bg-burgundy: #381827;
+  --accent-rose: #e9a6b7;
+  --accent-rose-soft: rgba(233, 166, 183, 0.22);
+  --accent-gold: #d8b477;
+  --accent-gold-bright: #f2d59c;
+  --accent-gold-soft: rgba(216, 180, 119, 0.2);
+  --text-white: #f8f2f4;
+  --text-muted: rgba(248, 242, 244, 0.72);
+  --text-subtle: rgba(248, 242, 244, 0.46);
+
+  /* Surfaces */
+  --glass-bg: rgba(17, 21, 44, 0.42);
+  --glass-border: rgba(216, 180, 119, 0.22);
+  --glass-border-rose: rgba(233, 166, 183, 0.24);
+  --paper-cream: #f7efe5;
+  --paper-ink: #2c1820;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-hand: 'Caveat', 'Segoe Script', cursive;
+
+  /* Easing */
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-silk: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Spacing & Layout */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --content-max: 1120px;
+}
